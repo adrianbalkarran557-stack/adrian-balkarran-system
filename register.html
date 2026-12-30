@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Ministry of Education-Schools &amp; Admissions</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="container">
+	<header>
+		<h1>Ministry of Education</h1>
+		<p>Shaping Minds, Building Futures &amp;  Empowering Communities</p>
+	</header>
+	
+	<nav>
+		<a href="index.html">Home</a>
+		<a href="about.html">About Us</a>
+		<a href="programs.html">Programs &amp; Curriculum</a>
+		<a href="schools.html">Schools &amp; Admissions</a>
+		<a href="news.html">News &amp; Notices</a>
+		<a href="contact.html">Contact Us</a>
+		<a href="register.html">Registeration Form</a>
+	</nav>
+	
+	<main>
+		<h2>Student Registration Form</h2>
+		<p>Please fill in all required fields below. Related information is group using the Student Registeration Form below:
+			
+			<fieldset>
+				<legend>Student Personal Information</legend>
+				<label for="fname">First Name:</label>
+				<input type="text" id="fname" name="fname" required><br>
+				
+				<label for="lname">Last Name:</label>
+				<input for="text" id="lname" name="lname" required><br>
+				
+				<label for="dob">Date of Birth:</label>
+				<input for="date" id="dob" name="dob" required><br>
+				
+				<label for="age">Age:</label>
+				<input for="number" id="age" name="age" min="3" max="25" required><br>
+				
+				<label>Gender:</label>
+				<input type="radio" id="male" name="gender" value="Male" required> Male
+				<input type="radio" id="female" name="gender" value="Female"> Female<br><br>
+			</fieldset>
+			
+			<fieldset>
+				<legend>Academic Placement Details</legend>
+				<label for="level">Educational Level:</label>
+				<select id="level" name="level" required>
+					<option value="">-- Select Level --</option>
+					<option value="ecce">Early Childhood (ECCE)</option>
+					<option value="primary">Primary School</option>
+					<option value="secondary">Secondary School</option>
+				</select><br>
+				
+				<label for="district">Preferred District:</label>
+				<select id="district" name="district" required>
+					<option value="">-- Select District --</option>
+					<option value="st_george_east">St. George East</option>
+					<option value="victoria">Victoria</option>
+					<option value="south_eastern">South Eastern</option>
+					<option value="caroni">Caroni</option>
+				</select><br>
+				
+				<label>Required Documents:</label>
+				<input type="checkbox" name="docs" value="birth_cert">Birth Ceritificate
+				<input type="checkbox" name="docs" value="immunization">Immunization Card
+				<input type="checkbox" name="docs" value="immunization">Proof of Address<br><br>
+				
+				<!--https://www.w3schools.com/tags/att_input_type_file.asp (Used this link to make an upload document)-->
+				<label for="upload">Upload Document:</label>
+				<input type="file" id="file" name="file"><br>
+			</fieldset>
+			
+			<fieldset>
+				<legend>Parent / Guardian Contact</legend>
+				<label for="gname">Guardian Name:</label>
+				<input type="text" id="gname" name="gname" required><br>
+				
+				<label for="email">Email Address:</label>
+				<input type="email" id="email" name="email" required><br>
+				
+				<label for="notes">Additional Notes:</label>
+				<textarea id="notes" name="notes" rows="5" cols="50">Enter any medical or special needs notes here...</textarea><br>
+			</fieldset>
+			
+			<input type="submit" value="Submit Registration">
+			<input type="reset" value="Reset Form">
+	</main>
+	
+		<footer>
+		<p>&copy; 2026 Adrian Balkarran. All rights Reserved. </p>
+		<p> Need help? <a href="contact.html">Contact Our Support Desk</a></p>
+	</footer>
+</div>
+</body>
+</html>
+			
